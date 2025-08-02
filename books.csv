@@ -1,0 +1,31 @@
+book_id,title,author,genre,rating,description,isbn,cover_url
+1,The Hobbit,J.R.R. Tolkien,Fantasy,4.7,A fantasy novel about a hobbit who goes on a grand adventure.,9780547928227,https://covers.openlibrary.org/b/isbn/9780547928227-M.jpg
+2,Harry Potter and the Sorcerer's Stone,J.K. Rowling,Fantasy,4.8,A young wizard discovers his magical heritage and attends Hogwarts.,9780439708180,https://covers.openlibrary.org/b/isbn/9780439708180-M.jpg
+3,To Kill a Mockingbird,Harper Lee,Classic,4.3,"A novel about racial injustice in the Deep South, seen through a child's eyes.",9780061120084,https://covers.openlibrary.org/b/isbn/9780061120084-M.jpg
+4,1984,George Orwell,Dystopian,4.4,A dystopian novel set in a totalitarian society ruled by Big Brother.,9780451524935,https://covers.openlibrary.org/b/isbn/9780451524935-M.jpg
+5,Pride and Prejudice,Jane Austen,Romance,4.2,A romantic novel that also critiques societal expectations and gender roles.,9780141439518,https://covers.openlibrary.org/b/isbn/9780141439518-M.jpg
+6,The Great Gatsby,F. Scott Fitzgerald,Classic,4.0,A tragic story of love and loss set in the Jazz Age.,9780743273565,https://covers.openlibrary.org/b/isbn/9780743273565-M.jpg
+7,The Catcher in the Rye,J.D. Salinger,Classic,3.9,A coming-of-age story of a disillusioned teenager in New York City.,9780316769488,https://covers.openlibrary.org/b/isbn/9780316769488-M.jpg
+8,The Hunger Games,Suzanne Collins,Dystopian,4.5,A dystopian survival game where teens fight to the death for the entertainment of the elite.,9780439023528,https://covers.openlibrary.org/b/isbn/9780439023528-M.jpg
+9,The Fault in Our Stars,John Green,Romance,4.3,A touching love story between two teenagers who meet at a cancer support group.,9780525478812,https://covers.openlibrary.org/b/isbn/9780525478812-M.jpg
+10,The Alchemist,Paulo Coelho,Adventure,4.1,A young shepherd sets out on a journey to find his personal legend and treasure.,9780061122415,https://covers.openlibrary.org/b/isbn/9780061122415-M.jpg
+11,The Da Vinci Code,Dan Brown,Thriller,4.0,A symbologist races to solve a murder mystery that could shake the foundations of Christianity.,9780307474278,https://covers.openlibrary.org/b/isbn/9780307474278-M.jpg
+12,The Girl with the Dragon Tattoo,Stieg Larsson,Mystery,4.1,A journalist and a hacker investigate a decades-old disappearance.,9780307454546,https://covers.openlibrary.org/b/isbn/9780307454546-M.jpg
+13,Gone Girl,Gillian Flynn,Thriller,4.0,A psychological thriller about a marriage gone terribly wrong.,9780307588371,https://covers.openlibrary.org/b/isbn/9780307588371-M.jpg
+14,The Shining,Stephen King,Horror,4.2,A man descends into madness while isolated with his family in a haunted hotel.,9780307743657,https://covers.openlibrary.org/b/isbn/9780307743657-M.jpg
+15,The Silent Patient,Alex Michaelides,Thriller,4.1,A woman stops speaking after committing a shocking act of violence.,9781250301697,https://covers.openlibrary.org/b/isbn/9781250301697-M.jpg
+16,Educated,Tara Westover,Biography,4.7,A woman who grew up in a survivalist family escapes to earn a PhD from Cambridge.,9780399590504,https://covers.openlibrary.org/b/isbn/9780399590504-M.jpg
+17,Sapiens,Yuval Noah Harari,Non-fiction,4.6,"A brief history of humankind, exploring evolution, culture, and society.",9780062316110,https://covers.openlibrary.org/b/isbn/9780062316110-M.jpg
+18,Atomic Habits,James Clear,Self-help,4.8,A guide to building good habits and breaking bad ones with tiny changes.,9780735211292,https://covers.openlibrary.org/b/isbn/9780735211292-M.jpg
+19,Thinking Fast and Slow,Daniel Kahneman,Self-help,4.5,A deep dive into the two systems that drive the way we think.,9780374533557,https://covers.openlibrary.org/b/isbn/9780374533557-M.jpg
+20,The Power of Now,Eckhart Tolle,Self-help,4.3,A spiritual guide to living fully in the present moment.,9781577314806,https://covers.openlibrary.org/b/isbn/9781577314806-M.jpg
+21,Dune,Frank Herbert,Science Fiction,4.4,"A futuristic epic about politics, prophecy, and power on a desert planet.",9780441013593,https://covers.openlibrary.org/b/isbn/9780441013593-M.jpg
+22,Brave New World,Aldous Huxley,Dystopian,4.2,A society controlled by pleasure and technology faces its own downfall.,9780060850524,https://covers.openlibrary.org/b/isbn/9780060850524-M.jpg
+23,Frankenstein,Mary Shelley,Classic,4.0,A scientist creates a monster who questions the meaning of life and humanity.,9780486282114,https://covers.openlibrary.org/b/isbn/9780486282114-M.jpg
+24,The Road,Cormac McCarthy,Dystopian,4.1,"A father and son journey through a post-apocalyptic world, searching for hope.",9780307387899,https://covers.openlibrary.org/b/isbn/9780307387899-M.jpg
+25,Little Women,Louisa May Alcott,Classic,4.3,The lives and dreams of four sisters growing up during the American Civil War.,9780147514011,https://covers.openlibrary.org/b/isbn/9780147514011-M.jpg
+26,Me Before You,Jojo Moyes,Romance,4.2,A heart-wrenching love story between a caregiver and a paralyzed man.,9780143124542,https://covers.openlibrary.org/b/isbn/9780143124542-M.jpg
+27,The Midnight Library,Matt Haig,Fiction,4.1,A woman explores alternate versions of her life through a magical library.,9780525559474,https://covers.openlibrary.org/b/isbn/9780525559474-M.jpg
+28,Verity,Colleen Hoover,Thriller,4.2,A ghostwriter uncovers dark secrets while writing an author's biography.,9781538724736,https://covers.openlibrary.org/b/isbn/9781538724736-M.jpg
+29,Where the Crawdads Sing,Delia Owens,Mystery,4.5,A girl raised in the marsh becomes the suspect in a murder case.,9780735219106,https://covers.openlibrary.org/b/isbn/9780735219106-M.jpg
+30,The Subtle Art of Not Giving a F*ck,Mark Manson,Self-help,4.0,A no-nonsense guide to living a meaningful life by embracing life's challenges.,9780062457714,https://covers.openlibrary.org/b/isbn/9780062457714-M.jpg
